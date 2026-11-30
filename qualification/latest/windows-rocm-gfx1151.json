@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "kind": "qualification_record",
-  "generated_at": "2026-11-29T22:05:47Z",
+  "generated_at": "2026-11-30T22:27:41Z",
   "build": {
-    "build_id": "llama-windows-rocm-gfx1151-x64.zip@46188340673",
+    "build_id": "llama-windows-rocm-gfx1151-x64.zip@46310803540",
     "artifact": "llama-windows-rocm-gfx1151-x64.zip",
     "os": "windows",
     "gfx_family": "gfx1151",
@@ -11,11 +11,11 @@
       "gfx1151"
     ],
     "rocm_version": "10.3.0a20261128",
-    "upstream_sha": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
+    "upstream_sha": "f6d944f6d5d3fd08e21414811d592a68d1f2c558",
     "release_tag": null,
     "hardware_validated": false,
     "hardware_gfx_target": null,
-    "run_id": "46188340673",
+    "run_id": "46310803540",
     "run_attempt": "1",
     "runner_env": null
   },
@@ -46,12 +46,12 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 16,
+          "duration_ms": 30,
           "error": null,
           "details": {
             "missing": [],
             "files": 348,
-            "bytes": 443643057
+            "bytes": 443764401
           }
         },
         {
@@ -76,7 +76,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 1219,
+          "duration_ms": 1234,
           "error": null,
           "details": {
             "binary": "ggml-hip.dll",
@@ -104,7 +104,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 155,
+          "duration_ms": 94,
           "error": null,
           "details": {
             "binaries_scanned": 73,
@@ -195,7 +195,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 844,
+          "duration_ms": 250,
           "error": null,
           "details": {
             "returncode": 0,
@@ -210,17 +210,17 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 61,
+          "duration_ms": 62,
           "error": null,
           "details": {
-            "archive_upstream_sha": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
-            "expected_upstream_sha": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
+            "archive_upstream_sha": "f6d944f6d5d3fd08e21414811d592a68d1f2c558",
+            "expected_upstream_sha": "f6d944f6d5d3fd08e21414811d592a68d1f2c558",
             "archive_rocm_version": "10.3.0a20261128",
             "expected_rocm_version": "10.3.0a20261128",
             "version_returncode": 0,
-            "version_output": "version: 1.1.0-dev (build 12840, commit 115deee8e)\nbuilt with Clang 24.0.0 for Windows",
-            "binary_commit": "115deee8e",
-            "binary_build_number": 12840,
+            "version_output": "version: 1.1.0-dev (build 12851, commit f6d944f6d)\nbuilt with Clang 24.0.0 for Windows",
+            "binary_commit": "f6d944f6d",
+            "binary_build_number": 12851,
             "compared": [
               "archive commit",
               "archive ROCm version",
@@ -285,13 +285,13 @@
   },
   "versions": {
     "rocm_nightly": "10.3.0a20261128",
-    "llamacpp_commit": "115deee8ecfbbacb1ab8a6137b62aac1f2f0724d",
-    "binary_reports_commit": "115deee8e",
-    "binary_reports_build": 12840
+    "llamacpp_commit": "f6d944f6d5d3fd08e21414811d592a68d1f2c558",
+    "binary_reports_commit": "f6d944f6d",
+    "binary_reports_build": 12851
   },
   "bundle": {
     "files": 348,
-    "bytes": 443643057,
+    "bytes": 443764401,
     "manifest": [
       [
         "LICENSE",
@@ -363,7 +363,7 @@
       ],
       [
         "llama-cli-impl.dll",
-        3605504
+        3647488
       ],
       [
         "llama-cli.exe",
@@ -371,7 +371,7 @@
       ],
       [
         "llama-common.dll",
-        9232384
+        9273344
       ],
       [
         "llama-completion-impl.dll",
@@ -527,7 +527,7 @@
       ],
       [
         "llama-server-impl.dll",
-        10099712
+        10138624
       ],
       [
         "llama-server.exe",
@@ -563,7 +563,7 @@
       ],
       [
         "llama.dll",
-        4499456
+        4497408
       ],
       [
         "llama.exe",
@@ -571,7 +571,7 @@
       ],
       [
         "mtmd.dll",
-        3439104
+        3440640
       ],
       [
         "origami.dll",
