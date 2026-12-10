@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "qualification_record",
-  "generated_at": "2026-12-09T04:09:35Z",
+  "generated_at": "2026-12-10T01:16:48Z",
   "build": {
-    "build_id": "llama-windows-rocm-gfx1150-x64.zip@47974074845",
+    "build_id": "llama-windows-rocm-gfx1150-x64.zip@48191590141",
     "artifact": "llama-windows-rocm-gfx1150-x64.zip",
     "os": "windows",
     "gfx_family": "gfx1150",
     "gpu_targets": [
       "gfx1150"
     ],
-    "rocm_version": "10.4.0a20261207",
-    "upstream_sha": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
+    "rocm_version": "10.4.0a20261208",
+    "upstream_sha": "98c7da3730c48714ded9bb79cc74da276cebf0a0",
     "release_tag": null,
     "hardware_validated": false,
     "hardware_gfx_target": null,
-    "run_id": "47974074845",
+    "run_id": "48191590141",
     "run_attempt": "1",
     "runner_env": null
   },
@@ -46,12 +46,12 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 31,
+          "duration_ms": 30,
           "error": null,
           "details": {
             "missing": [],
             "files": 346,
-            "bytes": 448021710
+            "bytes": 448641669
           }
         },
         {
@@ -67,7 +67,7 @@
             "exists": true,
             "targets": 1,
             "min_bytes": 16777216,
-            "bytes": 86111744
+            "bytes": 86687232
           }
         },
         {
@@ -76,11 +76,11 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 671,
+          "duration_ms": 1297,
           "error": null,
           "details": {
             "binary": "ggml-hip.dll",
-            "bytes_scanned": 86111744,
+            "bytes_scanned": 86687232,
             "bundle_magic_count": 144,
             "expected_count": 1,
             "present_count": 1,
@@ -104,7 +104,7 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 156,
+          "duration_ms": 94,
           "error": null,
           "details": {
             "binaries_scanned": 73,
@@ -195,11 +195,11 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 750,
+          "duration_ms": 297,
           "error": null,
           "details": {
             "returncode": 0,
-            "help_bytes": 64006,
+            "help_bytes": 63686,
             "flags_checked": 16,
             "flags_missing": []
           }
@@ -210,17 +210,17 @@
           "tier": "tier0",
           "status": "pass",
           "gating": true,
-          "duration_ms": 46,
+          "duration_ms": 61,
           "error": null,
           "details": {
-            "archive_upstream_sha": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
-            "expected_upstream_sha": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
-            "archive_rocm_version": "10.4.0a20261207",
-            "expected_rocm_version": "10.4.0a20261207",
+            "archive_upstream_sha": "98c7da3730c48714ded9bb79cc74da276cebf0a0",
+            "expected_upstream_sha": "98c7da3730c48714ded9bb79cc74da276cebf0a0",
+            "archive_rocm_version": "10.4.0a20261208",
+            "expected_rocm_version": "10.4.0a20261208",
             "version_returncode": 0,
-            "version_output": "version: 1.1.1-dev (build 13085, commit aa16847d7)\nbuilt with Clang 24.0.0 for Windows",
-            "binary_commit": "aa16847d7",
-            "binary_build_number": 13085,
+            "version_output": "version: 1.1.1-dev (build 13115, commit 98c7da373)\nbuilt with Clang 24.0.0 for Windows",
+            "binary_commit": "98c7da373",
+            "binary_build_number": 13115,
             "compared": [
               "archive commit",
               "archive ROCm version",
@@ -282,14 +282,14 @@
     "hardware_validated": []
   },
   "versions": {
-    "rocm_nightly": "10.4.0a20261207",
-    "llamacpp_commit": "aa16847d7c49c1094d076dc8e1cdd2413b485a98",
-    "binary_reports_commit": "aa16847d7",
-    "binary_reports_build": 13085
+    "rocm_nightly": "10.4.0a20261208",
+    "llamacpp_commit": "98c7da3730c48714ded9bb79cc74da276cebf0a0",
+    "binary_reports_commit": "98c7da373",
+    "binary_reports_build": 13115
   },
   "bundle": {
     "files": 346,
-    "bytes": 448021710,
+    "bytes": 448641669,
     "manifest": [
       [
         "LICENSE",
@@ -313,7 +313,7 @@
       ],
       [
         "ggml-hip.dll",
-        86111744
+        86687232
       ],
       [
         "ggml-rpc-server.exe",
@@ -321,7 +321,7 @@
       ],
       [
         "ggml-rpc.dll",
-        277504
+        278528
       ],
       [
         "ggml.dll",
@@ -333,11 +333,11 @@
       ],
       [
         "libhipblaslt.dll",
-        2825216
+        2834432
       ],
       [
         "libtensilelite-host.dll",
-        4883456
+        4900864
       ],
       [
         "llama-batched-bench-impl.dll",
@@ -493,7 +493,7 @@
       ],
       [
         "llama-perplexity-impl.dll",
-        229376
+        229888
       ],
       [
         "llama-perplexity.exe",
@@ -525,7 +525,7 @@
       ],
       [
         "llama-server-impl.dll",
-        10308608
+        10319872
       ],
       [
         "llama-server.exe",
@@ -577,7 +577,7 @@
       ],
       [
         "rocblas.dll",
-        21483520
+        21485056
       ],
       [
         "rocm_kpack.dll",
@@ -589,7 +589,7 @@
       ],
       [
         ".kpack/blas_lib_gfx1150.kpack",
-        5401807
+        5406865
       ],
       [
         ".kpack/fft_lib_gfx1150.kpack",
@@ -613,7 +613,7 @@
       ],
       [
         ".kpack/solver_lib_gfx1150.kpack",
-        27815568
+        27813851
       ],
       [
         ".kpack/sparse_lib_gfx1150.kpack",
@@ -901,7 +901,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP0_Signed_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5275
+        5300
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP0_UnsignedBias8_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -909,7 +909,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP0_UnsignedBias8_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5270
+        5280
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP1_Signed_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -917,7 +917,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP1_Signed_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5119
+        5131
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP1_UnsignedBias8_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -925,7 +925,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4B_BB_SABBG32x64x128_ZP1_UnsignedBias8_UA_Type_I4B_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5129
+        5152
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP0_Signed_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -933,7 +933,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP0_Signed_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5012
+        5045
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP0_UnsignedBias8_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -941,7 +941,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP0_UnsignedBias8_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5008
+        5039
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP1_Signed_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -949,7 +949,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP1_Signed_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5269
+        5291
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP1_UnsignedBias8_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.co",
@@ -957,7 +957,7 @@
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I4H_HH_SABBG32x64x128_ZP1_UnsignedBias8_UA_Type_I4H_HPA_Contraction_l_Alik_Bljk_Cijk_Dijk_gfx1150.dat.zlib",
-        5305
+        5319
       ],
       [
         "hipblaslt/library/gfx1150/TensileLibrary_I8I8_I8I8_HA_SAV_UA_Type_I8I8_HPA_Contraction_l_Ailk_Bjlk_Cijk_Dijk_gfx1150.co",
